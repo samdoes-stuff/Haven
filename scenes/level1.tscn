@@ -1,0 +1,311 @@
+[gd_scene format=4 uid="uid://dsh5urggbvd0o"]
+
+[ext_resource type="Script" uid="uid://d2h8unqocgq3d" path="res://scripts/level_1.gd" id="1_ejswk"]
+[ext_resource type="Texture2D" uid="uid://jvfopxa8twae" path="res://assets/images/tilemap/Terrain (16x16).png" id="1_g2h75"]
+[ext_resource type="Texture2D" uid="uid://cwm4pnp3hedce" path="res://assets/images/background/Pink.png" id="1_m7ahb"]
+[ext_resource type="PackedScene" uid="uid://dqh1tbmjjymgj" path="res://scenes/player.tscn" id="2_wwpf4"]
+[ext_resource type="PackedScene" uid="uid://caxc2iy7228us" path="res://scenes/snail.tscn" id="4_dwgg1"]
+[ext_resource type="PackedScene" uid="uid://dy624wo6y8ua" path="res://scenes/apple.tscn" id="5_ru4tf"]
+[ext_resource type="Texture2D" uid="uid://b51kygj8i2xjy" path="res://assets/images/end/Flag.png" id="6_6sh32"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wwpf4"]
+texture = ExtResource("1_g2h75")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+17:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:8/0 = 0
+18:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:8/0 = 0
+19:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:8/0 = 0
+20:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+17:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:9/0 = 0
+18:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:9/0 = 0
+19:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:9/0 = 0
+20:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+18:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:10/0 = 0
+19:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:10/0 = 0
+20:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_oeoub"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_wwpf4")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6sh32"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ejswk"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bbk5w"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_conm7"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3jkd"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3awl"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ku1j"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f31uk"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnai3"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
+atlas = ExtResource("6_6sh32")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1nob8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6sh32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ejswk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bbk5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_conm7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3jkd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u3awl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ku1j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f31uk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnai3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i8kv5")
+}],
+"loop": 1,
+"name": &"pop",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dxn3v"]
+size = Vector2(19.5, 41.5)
+
+[node name="LevelRoot" type="Node2D" unique_id=1155369885]
+script = ExtResource("1_ejswk")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=735591486]
+texture_filter = 1
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("1_m7ahb")
+stretch_mode = 1
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1512075862]
+texture_filter = 1
+scale = Vector2(3, 3)
+tile_map_data = PackedByteArray("AAAAAAAAAAAUAAgAAAAAAA4AAAARAAgAAAAAAAEAAAAUAAkAAAAAAAYAAAAUAAkAAAAAAAcAAAAUAAkAAAAAAAgAAAAUAAkAAAAAAAkAAAAUAAkAAAAAAAoAAAAUAAkAAAAAAAsAAAAUAAkAAAAAAAwAAAAUAAkAAAAAAA0AAAAUAAkAAAABAA4AAAASAAgAAAACAA4AAAASAAgAAAADAA4AAAASAAgAAAAEAA4AAAASAAgAAAAFAA4AAAASAAgAAAAGAA4AAAASAAgAAAAHAA4AAAASAAgAAAAIAA4AAAASAAgAAAAJAA4AAAASAAgAAAAKAA4AAAASAAgAAAALAA4AAAASAAgAAAAMAA4AAAASAAgAAAANAA4AAAASAAgAAAAOAA4AAAASAAgAAAAPAA4AAAASAAgAAAAQAA4AAAASAAgAAAARAA4AAAASAAgAAAASAA4AAAASAAgAAAATAA4AAAASAAgAAAAUAA4AAAASAAgAAAAVAA4AAAASAAgAAAAWAA4AAAASAAgAAAAXAA4AAAASAAgAAAAYAA4AAAASAAgAAAAZAA4AAAASAAgAAAAaAA4AAAAUAAoAAAAaAA0AAAAUAAkAAAAaAAwAAAAUAAkAAAAaAAsAAAAUAAkAAAAaAAoAAAAUAAkAAAAaAAkAAAAUAAkAAAAaAAgAAAAUAAkAAAAaAAcAAAAUAAkAAAAaAAEAAAAUAAkAAAAaAAAAAAATAAgAAAABAAAAAAASAAgAAAACAAAAAAASAAgAAAADAAAAAAASAAgAAAAEAAAAAAASAAgAAAAFAAAAAAASAAgAAAAGAAAAAAASAAgAAAAHAAAAAAASAAgAAAAIAAAAAAASAAgAAAAJAAAAAAASAAgAAAAKAAAAAAASAAgAAAALAAAAAAASAAgAAAAMAAAAAAASAAgAAAANAAAAAAASAAgAAAAOAAAAAAASAAgAAAAPAAAAAAASAAgAAAAQAAAAAAASAAgAAAARAAAAAAASAAgAAAASAAAAAAASAAgAAAATAAAAAAASAAgAAAAUAAAAAAASAAgAAAAVAAAAAAASAAgAAAAWAAAAAAASAAgAAAAXAAAAAAASAAgAAAAYAAAAAAASAAgAAAAZAAAAAAASAAgAAAABAAwAAAASAAkAAAABAA0AAAASAAoAAAACAAwAAAATAAkAAAACAA0AAAATAAoAAAAXAAYAAAARAAgAAAAYAAYAAAASAAgAAAAaAAYAAAATAAgAAAAZAAYAAAASAAgAAAAaAAIAAAAUAAkAAAAaAAMAAAAUAAoAAAAXAAcAAAARAAkAAAAYAAcAAAARAAkAAAAZAAcAAAARAAkAAAAZAAgAAAARAAkAAAAYAAgAAAARAAkAAAAXAAgAAAARAAkAAAANAAwAAAASAAkAAAANAA0AAAASAAoAAAAOAAwAAAATAAkAAAAOAA0AAAATAAoAAAAJAAkAAAARAAgAAAAKAAkAAAASAAgAAAALAAkAAAATAAgAAAAPAAcAAAARAAgAAAAQAAcAAAASAAgAAAARAAcAAAATAAgAAAAGAAcAAAARAAkAAAADAAYAAAARAAkAAAAUAAUAAAARAAkAAAAFAAMAAAARAAgAAAAGAAMAAAATAAgAAAALAAUAAAARAAkAAAAQAAMAAAARAAkAAAAJAAMAAAARAAkAAAAXAAMAAAARAAgAAAAYAAMAAAATAAgAAAAAAAIAAAAUAAkAAAAAAAMAAAAUAAkAAAAAAAQAAAAUAAkAAAAAAAUAAAAUAAkAAAA=")
+tile_set = SubResource("TileSet_oeoub")
+
+[node name="Player" parent="." unique_id=749511385 instance=ExtResource("2_wwpf4")]
+position = Vector2(88, 528)
+
+[node name="Enemies" type="Node2D" parent="." unique_id=2063977329]
+
+[node name="Snail" parent="Enemies" unique_id=347635295 instance=ExtResource("4_dwgg1")]
+position = Vector2(568, 640)
+
+[node name="Snail2" parent="Enemies" unique_id=243015781 instance=ExtResource("4_dwgg1")]
+position = Vector2(1152, 640)
+
+[node name="Apples" type="Node2D" parent="." unique_id=1566698071]
+
+[node name="Apple" parent="Apples" unique_id=249675350 instance=ExtResource("5_ru4tf")]
+position = Vector2(120, 120)
+
+[node name="Apple2" parent="Apples" unique_id=333123074 instance=ExtResource("5_ru4tf")]
+position = Vector2(552, 216.00002)
+
+[node name="Apple3" parent="Apples" unique_id=1887060736 instance=ExtResource("5_ru4tf")]
+position = Vector2(1208, 592)
+
+[node name="Apple4" parent="Apples" unique_id=1021927291 instance=ExtResource("5_ru4tf")]
+position = Vector2(672, 552)
+
+[node name="Apple5" parent="Apples" unique_id=169139980 instance=ExtResource("5_ru4tf")]
+position = Vector2(792, 120)
+
+[node name="Flag" type="Area2D" parent="." unique_id=1514134244]
+texture_filter = 1
+scale = Vector2(2, 2)
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Flag" unique_id=1289933258]
+position = Vector2(621.5, 112)
+sprite_frames = SubResource("SpriteFrames_1nob8")
+animation = &"pop"
+autoplay = "pop"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Flag" unique_id=2123778407]
+position = Vector2(622.25, 121)
+shape = SubResource("RectangleShape2D_dxn3v")
